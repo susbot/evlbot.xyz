@@ -24,6 +24,14 @@
   --amber: #f59e0b;
   --amber-bright: #fbbf24;
   --amber-glow: rgba(245,158,11,0.10);
+
+  --blue: #58a6ff;
+  --blue-bright: #79b8ff;
+  --blue-glow: rgba(88,166,255,0.10);
+
+  --peach: #ffb787;
+  --peach-bright: #ffcba3;
+  --peach-glow: rgba(255,183,135,0.10);
 }
 
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
@@ -61,6 +69,8 @@ body { background: var(--bg); color: var(--text); font-family: 'IBM Plex Sans', 
 .course-card.purple:hover  { border-color: var(--purple); }
 .course-card.sky:hover    { border-color: var(--sky); }
 .course-card.amber:hover  { border-color: var(--amber); }
+.course-card.blue:hover   { border-color: var(--blue); }
+.course-card.peach:hover  { border-color: var(--peach); }
 
 .card-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
 
@@ -68,6 +78,8 @@ body { background: var(--bg); color: var(--text); font-family: 'IBM Plex Sans', 
 .purple .card-icon { background: var(--purple-glow); border: 1px solid rgba(124,58,237,.3); }
 .sky .card-icon    { background: var(--sky-glow);    border: 1px solid rgba(14,165,233,.3); }
 .amber .card-icon  { background: var(--amber-glow);  border: 1px solid rgba(245,158,11,.3); }
+.blue .card-icon   { background: var(--blue-glow);   border: 1px solid rgba(88,166,255,.3); }
+.peach .card-icon  { background: var(--peach-glow);  border: 1px solid rgba(255,183,135,.3); }
 
 .pill { font-size: 9px; padding: 2px 8px; border-radius: 99px; font-weight: 600; letter-spacing: .04em; font-family: 'IBM Plex Mono', monospace; }
 .pill-live  { background: rgba(16,185,129,.12); color: var(--green); border: 1px solid rgba(16,185,129,.25); }
@@ -77,6 +89,8 @@ body { background: var(--bg); color: var(--text); font-family: 'IBM Plex Sans', 
 .purple .card-label { color: var(--purple-bright); }
 .sky .card-label    { color: var(--sky-bright); }
 .amber .card-label  { color: var(--amber-bright); }
+.blue .card-label   { color: var(--blue-bright); }
+.peach .card-label  { color: var(--peach-bright); }
 
 .card-title { font-size: 18px; font-weight: 600; color: #fff; line-height: 1.25; margin-bottom: 8px; }
 .card-desc  { font-size: 13px; color: var(--muted); line-height: 1.7; flex: 1; margin-bottom: 20px; }
@@ -87,11 +101,15 @@ body { background: var(--bg); color: var(--text); font-family: 'IBM Plex Sans', 
 .purple .card-stat-num { color: var(--purple-bright); }
 .sky .card-stat-num    { color: var(--sky-bright); }
 .amber .card-stat-num  { color: var(--amber-bright); }
+.blue .card-stat-num   { color: var(--blue-bright); }
+.peach .card-stat-num  { color: var(--peach-bright); }
 
 .card-link { display: block; width: 100%; border: none; border-radius: 8px; padding: 11px; font-family: 'IBM Plex Sans', sans-serif; font-size: 13px; font-weight: 500; cursor: pointer; text-align: center; text-decoration: none; transition: opacity .15s; }
 .purple .card-link { background: var(--purple); color: #fff; }
 .sky .card-link    { background: var(--sky);    color: #fff; }
 .amber .card-link  { background: var(--amber);  color: #0a0a0f; }
+.blue .card-link   { background: var(--blue);   color: #0a0a0f; }
+.peach .card-link  { background: var(--peach);  color: #0a0a0f; }
 .card-link:hover   { opacity: .85; }
 .card-link.disabled { background: var(--surface2); color: var(--muted); cursor: default; pointer-events: none; }
 
