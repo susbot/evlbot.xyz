@@ -40,6 +40,10 @@
   --rose: #e11d48;
   --rose-bright: #fb7185;
   --rose-glow: rgba(225,29,72,0.10);
+
+  --teal: #34d399;
+  --teal-bright: #6ee7b7;
+  --teal-glow: rgba(52,211,153,0.10);
 }
 
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
@@ -81,6 +85,7 @@ body { background: var(--bg); color: var(--text); font-family: 'IBM Plex Sans', 
 .course-card.peach:hover  { border-color: var(--peach); }
 .course-card.orange:hover { border-color: var(--orange); }
 .course-card.rose:hover   { border-color: var(--rose); }
+.course-card.teal:hover   { border-color: var(--teal); }
 
 .card-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
 
@@ -92,6 +97,7 @@ body { background: var(--bg); color: var(--text); font-family: 'IBM Plex Sans', 
 .peach .card-icon  { background: var(--peach-glow);  border: 1px solid rgba(255,183,135,.3); }
 .orange .card-icon { background: var(--orange-glow); border: 1px solid rgba(239,159,39,.3); }
 .rose .card-icon   { background: var(--rose-glow);   border: 1px solid rgba(225,29,72,.3); }
+.teal .card-icon   { background: var(--teal-glow);   border: 1px solid rgba(52,211,153,.3); }
 
 .pill { font-size: 9px; padding: 2px 8px; border-radius: 99px; font-weight: 600; letter-spacing: .04em; font-family: 'IBM Plex Mono', monospace; }
 .pill-live  { background: rgba(16,185,129,.12); color: var(--green); border: 1px solid rgba(16,185,129,.25); }
@@ -105,6 +111,7 @@ body { background: var(--bg); color: var(--text); font-family: 'IBM Plex Sans', 
 .peach .card-label  { color: var(--peach-bright); }
 .orange .card-label { color: var(--orange-bright); }
 .rose .card-label   { color: var(--rose-bright); }
+.teal .card-label   { color: var(--teal-bright); }
 
 .card-title { font-size: 18px; font-weight: 600; color: #fff; line-height: 1.25; margin-bottom: 8px; }
 .card-desc  { font-size: 13px; color: var(--muted); line-height: 1.7; flex: 1; margin-bottom: 20px; }
@@ -119,6 +126,7 @@ body { background: var(--bg); color: var(--text); font-family: 'IBM Plex Sans', 
 .peach .card-stat-num  { color: var(--peach-bright); }
 .orange .card-stat-num { color: var(--orange-bright); }
 .rose .card-stat-num   { color: var(--rose-bright); }
+.teal .card-stat-num   { color: var(--teal-bright); }
 
 .card-link { display: block; width: 100%; border: none; border-radius: 8px; padding: 11px; font-family: 'IBM Plex Sans', sans-serif; font-size: 13px; font-weight: 500; cursor: pointer; text-align: center; text-decoration: none; transition: opacity .15s; }
 .purple .card-link { background: var(--purple); color: #fff; }
@@ -128,6 +136,7 @@ body { background: var(--bg); color: var(--text); font-family: 'IBM Plex Sans', 
 .peach .card-link  { background: var(--peach);  color: #0a0a0f; }
 .orange .card-link { background: var(--orange); color: #0a0a0f; }
 .rose .card-link   { background: var(--rose);   color: #fff; }
+.teal .card-link   { background: var(--teal);   color: #0a0a0f; }
 .card-link:hover   { opacity: .85; }
 .card-link.disabled { background: var(--surface2); color: var(--muted); cursor: default; pointer-events: none; }
 
