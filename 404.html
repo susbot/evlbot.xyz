@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Page not found · evlbot.xyz</title>
+<script>
+// The labs moved to their own subdomains. Send old deep links to the same page there.
+(function () {
+  var moved = {
+    "llm": "https://llm.evlbot.xyz",
+    "llm-agentic-workflows": "https://agentic.evlbot.xyz",
+    "web-sec": "https://websec.evlbot.xyz"
+  };
+  var m = location.pathname.match(/^\/([^\/]+)(\/.*)?$/);
+  if (m && Object.prototype.hasOwnProperty.call(moved, m[1])) {
+    location.replace(moved[m[1]] + (m[2] || "/") + location.search + location.hash);
+  }
+})();
+</script>
+<link rel="stylesheet" href="/main.css">
+</head>
+<body>
+<div class="hero">
+  <h1 class="hero-title">Page not found</h1>
+  <p class="hero-sub">That page doesn't exist or has moved. <a href="/" style="color:#38bdf8;">Go to the evlbot.xyz home page</a></p>
+</div>
+</body>
+</html>
